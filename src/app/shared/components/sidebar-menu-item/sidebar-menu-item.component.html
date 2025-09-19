@@ -1,0 +1,18 @@
+<a [routerLink]="path" routerLinkActive="bg-gray-800 border-r-2 border-indigo-400"
+  class="flex items-center p-3 rounded-lg hover:bg-gray-700 transition-all duration-200 group">
+
+  <i class="{{icon}} text-xl mr-3 text-indigo-400 group-hover:text-indigo-300"></i>
+
+  <div class="flex-1">
+    <div class="text-sm font-medium text-white group-hover:text-gray-100">
+      {{title}}
+    </div>
+    <div class="text-xs text-gray-400 group-hover:text-gray-300 mt-1">
+      {{description}}
+    </div>
+  </div>
+
+  <!-- Flecha indicadora -->
+  <i
+    class="fa-solid fa-chevron-right text-xs text-gray-500 group-hover:text-gray-400 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+</a>

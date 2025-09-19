@@ -3,6 +3,37 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    "baseUrl": "./src",
+    "paths": {
+      // ===== Shared =====
+
+      "@shared/*": ["app/shared/*"],
+      "@shared/components/*": ["app/shared/components/*"],
+      "@shared/layouts/*": ["app/shared/layouts/*"],
+      "@shared/templates/*": ["app/shared/template/*"],
+      "@shared/interfaces/*": ["app/shared/interfaces/*"],
+
+
+      // ===== CORE =====
+      "@core/*": ["app/core/*"],
+      "@core/services/*": ["app/core/services/*"],
+      "@core/guards/*": ["app/core/guards/*"],
+      "@core/interceptors/*": ["app/core/interceptors/*"],
+      "@core/utils/*": ["app/core/utils/*"],
+      "@core/constants/*": ["app/core/constants/*"],
+
+      // ===== FEATURES =====
+      "@features/*": ["app/features/*"],
+      "@features/orthography/*": ["app/features/orthography-page/*"],
+      "@features/pros-cons/*": ["app/features/pros-cons-page/*"],
+      "@features/pros-cons-stream/*": ["app/features/props-cons-stream/*"],
+      "@features/translate/*": ["app/features/translate-page/*"],
+      "@features/text-to-audio/*": ["app/features/text-to-audio-page/*"],
+      "@features/audio-to-text/*": ["app/features/audio-to-text-page/*"],
+      "@features/image-generation/*": ["app/features/image-generation-page/*"],
+      "@features/image-tuning/*": ["app/features/image-tuning-page/*"],
+      "@features/assistant/*": ["app/features/assistant-page/*"],
+    },
     "outDir": "./dist/out-tsc",
     "strict": true,
     "noImplicitOverride": true,
